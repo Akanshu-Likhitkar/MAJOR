@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="TalentMind V4 - AI Interview Preparation Platform">
+
+    <title>TalentMind V4</title>
+
+    <link rel="stylesheet" href="/style.css?v=4">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <aside>
+
+        <div class="brand">
+
+            <span>✳</span> TalentMind
+
+            <span class="purple">AI</span>
+
+        </div>
+
+        <small>WORKSPACE</small>
+
+        <nav>
+
+            <button data-page="Overview"
+                    onclick="dashboard()">
+
+                ▦ &nbsp; Dashboard
+
+            </button>
+
+            <button data-page="Live interview"
+                    onclick="setup()">
+
+                ◉ &nbsp; AI Interview
+
+            </button>
+
+            <button data-page="Resume"
+                    onclick="resumePage()">
+
+                ▤ &nbsp; Resume Analyzer
+
+            </button>
+
+            <button data-page="Analytics"
+                    onclick="analyticsPage()">
+
+                ▥ &nbsp; Analytics
+
+            </button>
+
+            <button data-page="Roadmap"
+                    onclick="roadmapPage()">
+
+                ◇ &nbsp; Learning Roadmap
+
+            </button>
+
+            <button data-page="Interview history"
+                    onclick="historyPage()">
+
+                ◷ &nbsp; Interview History
+
+            </button>
+
+            <button data-page="Schedule"
+                    onclick="schedule()">
+
+                ▤ &nbsp; Schedule
+
+            </button>
+
+        </nav>
+
+        <div class="sidefoot">
+
+            <span class="dot"></span>
+
+            Local AI workspace
+
+            <br>
+
+            <small>PRIVATE PRACTICE STUDIO</small>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN WORKSPACE -->
+
+    <main>
+
+        <header>
+
+            <span>
+
+                Workspace /
+
+                <b id="crumb">Overview</b>
+
+            </span>
+
+            <button class="ghost"
+                    onclick="document.body.classList.toggle('light')">
+
+                ◐ Theme
+
+            </button>
+
+            <button class="ghost"
+                    onclick="logout()">
+
+                Sign out
+
+            </button>
+
+        </header>
+
+
+        <!-- DYNAMIC PAGE CONTENT -->
+
+        <div id="view"></div>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="/app.js?v=4"></script>
+
+</body>
+
+</html>
